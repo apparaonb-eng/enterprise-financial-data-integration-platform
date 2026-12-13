@@ -1,0 +1,6 @@
+[
+ {"id":"E100","posted":"2026-12-01","total":"1500.00","ccy":"USD","memo":"Invoice INV-1001","ledger":"AR"},
+ {"id":"E101","posted":"2026-12-04","total":"-45.00","ccy":"USD","memo":"Office supplies","ledger":"AP"},
+ {"id":"E102","posted":"2026-12-05","total":"980.00","ccy":"GBP","memo":"Invoice INV-1002","ledger":"AR"},
+ {"id":"E103","posted":"2026-12-07","total":"2500.00","ccy":"USD","memo":"Invoice INV-1003","ledger":"AR"}
+]

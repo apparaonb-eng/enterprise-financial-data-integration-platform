@@ -1,0 +1,7 @@
+txn_id,date,amount,currency,description,account
+B001,2026-12-01,1500.00,USD,Customer payment INV-1001,ops
+B002,2026-12-02,-320.50,USD,Cloud hosting,ops
+B003,2026-12-03,-1200.00,EUR,Supplier Berlin,ops
+B003,2026-12-03,-1200.00,EUR,Supplier Berlin,ops
+B004,12/05/2026,980.00,GBP,Customer payment INV-1002,ops
+B005,2026-12-06,abc,USD,Corrupt row,ops
